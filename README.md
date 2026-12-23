@@ -8,9 +8,13 @@ Machine Learning based Laptop Price Prediction and Resale Value Estimator using 
 ![Machine Learning](https://img.shields.io/badge/Machine-Learning-blue)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+
 ## 🚀 Live Web Application
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](YOUR_STREAMLIT_URL)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://laptop-price-prediction-abhi-092.streamlit.app)
+
+**Live Website:** https://laptop-price-prediction-abhi-092.streamlit.app
+
 
 ## 📌 Project Overview
 
