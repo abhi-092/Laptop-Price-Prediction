@@ -67,7 +67,7 @@ Python and Streamlit.
 
 Clone the repository:
 
-    git clone https://github.com/YOUR_USERNAME/Laptop-Price-Prediction.git
+    git clone https://github.com/abhi-092/Laptop-Price-Prediction.git
 
 Open the project directory:
 
